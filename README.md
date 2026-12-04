@@ -13,7 +13,7 @@
 
 <br/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Arial+Black&weight=900&size=22&duration=2800&pause=700&color=E50914&center=true&vCenter=true&width=800&lines=Full-Stack+Developer+%7C+Angular+%E2%80%A2+TypeScript+%E2%80%A2+C%23+.NET+Core;Accessible%2C+responsive+UIs+%E2%80%A2+REST+APIs;DevOps+%26+Cloud+%7C+7%2B+Years;Azure+%E2%80%A2+AWS+%E2%80%A2+Kubernetes+%E2%80%A2+GitHub+Actions;Google+Cloud+Certified+DevOps+Engineer)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Arial+Black&weight=900&size=22&duration=2800&pause=700&color=E50914&center=true&vCenter=true&width=800&lines=Full-Stack+Developer+%7C+Angular+%E2%80%A2+TypeScript+%E2%80%A2+C%23+.NET+Core;Accessible%2C+responsive+UIs+%E2%80%A2+REST+APIs;DevOps+%26+Cloud+%7C+8%2B+Years;Azure+%E2%80%A2+AWS+%E2%80%A2+Kubernetes+%E2%80%A2+GitHub+Actions;Google+Cloud+Certified+DevOps+Engineer)](https://git.io/typing-svg)
 
 </div>
 
@@ -29,9 +29,9 @@
 <tr>
 <td width="60%">
 
-**Full-stack developer and DevOps engineer** with **7+ years** in enterprise software delivery. I build web interfaces in **Angular** and **TypeScript** (with **React** and **Vue** where they fit) on top of **C# / ASP.NET Core** REST APIs, and I ship them through CI/CD pipelines I design myself.
+**Full-stack developer and DevOps engineer** with **8+ years** in enterprise software delivery. I build web interfaces in **Angular** and **TypeScript** (with **React** and **Vue** where they fit) on top of **C# / ASP.NET Core** REST APIs, and I ship them through CI/CD pipelines I design myself.
 
-Alongside my platform work, I have built internal tools, dashboards and deployment portals for engineering teams, so I know both sides: a UI people find clear and fast, and the **Azure**, **Kubernetes**, **GitHub Actions** and **Terraform** setup that keeps it running. I care about accessibility (WCAG 2.1 AA), clean reusable components, and automated tests.
+Alongside cloud and DevOps work, I have built internal tools, dashboards and deployment portals for engineering teams, so I know both sides: a UI people find clear and fast, and the **Azure**, **Kubernetes**, **GitHub Actions** and **Terraform** setup that keeps it running. I care about accessibility (WCAG 2.1 AA), clean reusable components, and automated tests.
 
 👉 See **[LearnHub](https://github.com/anilkumardvr/learnhub)**: an accessible Angular + ASP.NET Core learning app with tests and CI.
 
@@ -42,7 +42,7 @@ Alongside my platform work, I have built internal tools, dashboards and deployme
 
 | | |
 |---|---|
-| 🏢 **Role** | Senior DevOps Engineer @ **LTIMindtree** |
+| 🏢 **Role** | Senior Software Engineer @ **LTIMindtree** |
 | 💻 **Build** | Angular · TypeScript · C# .NET Core |
 | ☁️ **Cloud** | Azure · AWS · GCP |
 | 🏆 **Cert** | Google Cloud Pro DevOps |
@@ -162,41 +162,54 @@ Alongside my platform work, I have built internal tools, dashboards and deployme
 
 ## ◼ EXPERIENCE
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&duration=2500&pause=600&color=E50914&center=true&vCenter=true&width=800&lines=🔷+LTIMindtree+%7C+Senior+DevOps+Engineer+%7C+Feb+2023–Present;🔷+ADP+%7C+DevOps+%2F+Azure+Engineer+%7C+2019–2023;🔷+Gemini+Consulting+%7C+Software+Engineer+%7C+2017–2019)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&duration=2500&pause=600&color=E50914&center=true&vCenter=true&width=800&lines=🔷+LTIMindtree+%7C+Senior+Software+Engineer+%7C+2023–Present;🔷+Mastercard+%7C+Azure+Cloud+Infrastructure+Engineer+%7C+2021–2023;🔷+ADP+%7C+DevOps+Engineer+%2F+Azure+Engineer+%7C+2019–2021;🔷+Gemini+Consulting+%7C+Software+Engineer+%7C+2017–2019)](https://git.io/typing-svg)
 
 </div>
 
 <details>
-<summary><b>🔷 LTIMindtree — Senior DevOps Engineer | AI Infra & Platform Engineering</b> &nbsp;<code>Feb 2023 – Present</code></summary>
+<summary><b>🔷 LTIMindtree — Senior Software Engineer</b> &nbsp;<code>Sep 2023 – Present</code></summary>
 
 <br/>
 
-> Angular · TypeScript · C# .NET Core · AKS · Kubernetes · GitHub Actions · Terraform · ArgoCD · Helm · RabbitMQ · Azure Key Vault
+> Angular · TypeScript · React · JavaScript · HTML5 · CSS3 · C# .NET Core · REST APIs · Web Components · Python · GitHub Actions · Azure DevOps · Jenkins · Docker · Veracode · OAuth 2.0 · SSO
 
-- Build internal web tools for engineering teams alongside platform work: Angular/TypeScript front ends backed by C# .NET Core REST APIs, delivered through the same CI/CD pipelines
+- Developed and maintained scalable, modular web applications using React.js, TypeScript, JavaScript, HTML5 and CSS3, implementing reusable UI components, responsive interfaces and single-page application architecture
+- Build internal web tools for engineering teams: Angular/TypeScript front ends backed by C# .NET Core REST APIs, delivered through the same CI/CD pipelines
 - Built dashboards and deployment portals in Angular and TypeScript with C# .NET Core APIs, giving development teams self-service views of environments, releases and pipeline status
-- Designed and operated Kubernetes-based platform infrastructure supporting enterprise middleware and distributed applications
-- Built reusable CI/CD workflows and deployment automation using GitHub Actions, Azure DevOps, Jenkins, and IaC practices
-- Implemented GitOps deployment patterns using ArgoCD and standardized Helm-based deployment templates
-- Managed highly available middleware: **RabbitMQ, ActiveMQ Artemis, Couchbase, MinIO, Memcached** on K8s
-- Automated infrastructure provisioning, secrets management, and workload identity integrations using Terraform and Azure Key Vault
-- Improved platform reliability through incident response, RCA, monitoring, and proactive infrastructure optimization
-- Implemented observability with Azure Monitor, Prometheus, Grafana, Elasticsearch and Log Analytics, and backup and disaster recovery with **Velero**
+- Designed and integrated application components using REST APIs, JSON, XML, DOM and Web Components, supporting secure client-server communication, backend service integration and performance optimization
+- Developed reusable automation and software delivery workflows using Python, Git, GitHub Actions, Azure DevOps, Jenkins and Docker, integrating Veracode security scans, automated testing, code validation and controlled releases
+- Implemented web application security using SSO, OAuth 2.0, RBAC, SSL/TLS and secure API integration, supporting authentication, authorization, vulnerability remediation and enterprise security standards
+- Collaborated with development, UX, QA and architecture teams on UI design, code reviews, debugging, refactoring, performance optimization and technical documentation, using AI-assisted development tools to improve code quality
 
 </details>
 
 <details>
-<summary><b>🔷 ADP — DevOps Engineer / Azure Engineer</b> &nbsp;<code>Oct 2019 – Feb 2023</code></summary>
+<summary><b>🔷 Mastercard — Azure Cloud Infrastructure Engineer</b> &nbsp;<code>Feb 2021 – Aug 2023</code></summary>
 
 <br/>
 
-> C# · ASP.NET MVC · .NET Core · Angular · Windows Server · IIS · Linux · Cloud Storage · Backup Automation
+> Azure · Azure DevOps · .NET · Python · AKS · Kubernetes · Docker · Helm · Calico · ACR · Terraform · Ansible · PowerShell · Azure SQL · Data Factory · Databricks · MongoDB · Cassandra · ELK · Nagios
+
+- Configured and deployed Azure services including Virtual Networks, subnets, Azure SQL, Data Factory, Databricks, HDInsight and Stream Analytics for high-availability data and application workflows, with Log Analytics monitoring and Key Vault secrets
+- Built and maintained CI/CD pipelines for .NET and Python applications in Azure DevOps, integrating GitHub, Azure Repos and Azure Artifacts, and supported UAT, automated and manual testing through Azure DevOps Test Plans
+- Engineered and deployed containerized microservices on Docker and AKS with Helm charts, manifests and ConfigMaps; automated deployments, scaling and versioning across namespaces, with Calico networking and ACR / Docker Hub registries
+- Developed Ansible playbooks and roles with Ansible Vault and Tower, and automated Kubernetes cluster provisioning and microservice deployments with Terraform and Ansible
+- Scripted automation and monitoring in PowerShell and Python (Bitbucket hooks, agent log collection, diagnostics); worked with MongoDB and Cassandra, and used Nagios and ELK for monitoring on Linux/RedHat
+
+</details>
+
+<details>
+<summary><b>🔷 ADP — DevOps Engineer / Azure Engineer</b> &nbsp;<code>Oct 2019 – Feb 2021</code></summary>
+
+<br/>
+
+> C# · ASP.NET MVC · .NET Core · Angular · IIS · Azure · ARM · PowerShell · Azure AD · Jenkins · Terraform · Ansible · AKS · Helm
 
 - Developed and maintained internal ASP.NET MVC / .NET Core tools and Angular screens alongside infrastructure duties, and hosted them on IIS
-- Administered Linux servers: user management, package management, system hardening, and troubleshooting
-- Managed Windows Server environments including IIS hosting, services, and application deployments
-- Provided hands-on support for cloud storage, backup automation, and efficient object storage usage
-- Collaborated with cross-functional teams to improve operational efficiency, documentation, and knowledge transfer
+- Migrated legacy Azure infrastructure from classic (v1) to ARM (v2) with PowerShell for repeatable deployments; configured DNS, Traffic Manager, web apps, application gateways and Application Insights
+- Implemented RBAC with Azure AD for least-privilege access, set up Azure Site Recovery and Backup Vaults, and migrated on-prem servers to Azure VMs with availability sets
+- Built and managed Jenkins CI/CD pipelines across Windows and Linux, and automated infrastructure provisioning with Terraform and Ansible
+- Deployed Kubernetes clusters with Helm and implemented zero-downtime blue/green deployments using AKS and Terraform modules
 
 </details>
 
@@ -205,13 +218,13 @@ Alongside my platform work, I have built internal tools, dashboards and deployme
 
 <br/>
 
-> JavaScript · HTML5 · CSS3 · C# · Linux · Unix · Nagios · AWS EC2 · Auto Scaling · Load Balancers
+> JavaScript · HTML5 · CSS3 · C# · AWS (EC2 · ELB · Route 53 · RDS · S3) · Jenkins · Git · Maven · Python · Bash · Linux · WebLogic · Nagios
 
 - Built web pages and small C# utilities for internal monitoring and reporting alongside server administration
-- Administered Linux/Unix servers: installation, configuration, and monitoring
-- Configured Nagios monitoring and alerting for infrastructure performance management
-- Implemented AWS infrastructure: EC2, Auto Scaling, and Load Balancers
-- Maintained system security using firewall configurations and compliance monitoring tools
+- Designed and deployed highly available AWS infrastructure using EC2, Auto Scaling, ELB, Route 53 and AMIs, with disaster recovery via RDS snapshots and S3
+- Automated CI/CD workflows with Jenkins, Git, Maven and Nexus, including GitHub and JIRA webhook triggers and scheduled nightly builds
+- Migrated on-prem databases to AWS RDS with multi-AZ replication, and monitored activity with CloudTrail and CloudWatch alerts
+- Administered RedHat and CentOS servers, set up and tuned WebLogic Server, and implemented Nagios monitoring
 
 </details>
 
