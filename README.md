@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0d0d,50:8B0000,100:E50914&height=220&section=header&text=ANIL%20DEVANDLA&fontSize=72&fontColor=FFFFFF&fontAlignY=38&fontAlign=50&desc=Full-Stack%20Developer%20(Angular%20%E2%80%A2%20.NET)%20%E2%80%A2%20DevOps%20%26%20Cloud%20Engineer&descAlignY=58&descSize=16&animation=fadeIn&fontFamily=Impact"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0d0d,50:8B0000,100:E50914&height=220&section=header&text=ANIL%20DEVANDLA&fontSize=72&fontColor=FFFFFF&fontAlignY=38&fontAlign=50&desc=Full-Stack%20Developer%20%E2%80%A2%20Angular%20%E2%80%A2%20.NET%20%E2%80%A2%20DevOps%20and%20Clouddesc=Full-Stack%20Developer%20(Angular%20%E2%80%A2%20.NET)%20%E2%80%A2%20DevOps%20%26%20Cloud%20Engineer&descAlignY=58&descSize=16&animation=fadeIn&fontFamily=Impact"/>
 
 </div>
 
