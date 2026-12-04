@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0d0d,50:8B0000,100:E50914&height=220&section=header&text=ANIL%20DEVANDLA&fontSize=72&fontColor=FFFFFF&fontAlignY=38&fontAlign=50&desc=Senior%20DevOps%20Engineer%20%E2%80%A2%20Platform%20Engineering%20%E2%80%A2%20AI%20Infrastructure&descAlignY=58&descSize=16&animation=fadeIn&fontFamily=Impact"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0d0d,50:8B0000,100:E50914&height=220&section=header&text=ANIL%20DEVANDLA&fontSize=72&fontColor=FFFFFF&fontAlignY=38&fontAlign=50&desc=Full-Stack%20Developer%20(Angular%20%E2%80%A2%20.NET)%20%E2%80%A2%20DevOps%20%26%20Cloud%20Engineer&descAlignY=58&descSize=16&animation=fadeIn&fontFamily=Impact"/>
 
 </div>
 
@@ -13,7 +13,7 @@
 
 <br/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Arial+Black&weight=900&size=22&duration=2800&pause=700&color=E50914&center=true&vCenter=true&width=800&lines=Senior+DevOps+Engineer+%7C+7%2B+Years;Platform+Engineering+%7C+AI+Infrastructure;Kubernetes+%E2%80%A2+Terraform+%E2%80%A2+CI%2FCD+%E2%80%A2+GitOps;Azure+%E2%80%A2+AWS+%E2%80%A2+GCP+Multi-Cloud;Google+Cloud+Certified+DevOps+Engineer)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Arial+Black&weight=900&size=22&duration=2800&pause=700&color=E50914&center=true&vCenter=true&width=800&lines=Full-Stack+Developer+%7C+Angular+%E2%80%A2+TypeScript+%E2%80%A2+C%23+.NET+Core;Accessible%2C+responsive+UIs+%E2%80%A2+REST+APIs;DevOps+%26+Cloud+%7C+7%2B+Years;Azure+%E2%80%A2+AWS+%E2%80%A2+Kubernetes+%E2%80%A2+GitHub+Actions;Google+Cloud+Certified+DevOps+Engineer)](https://git.io/typing-svg)
 
 </div>
 
@@ -29,9 +29,11 @@
 <tr>
 <td width="60%">
 
-**Senior Platform Engineer** with **7+ years** designing, automating, and operating enterprise-scale cloud infrastructure, CI/CD platforms, and Kubernetes environments.
+**Full-stack developer and DevOps engineer** with **7+ years** in enterprise software delivery. I build web interfaces in **Angular** and **TypeScript** (with **React** and **Vue** where they fit) on top of **C# / ASP.NET Core** REST APIs, and I ship them through CI/CD pipelines I design myself.
 
-Proven expertise in developer platforms, GitOps workflows, reusable deployment patterns, and infrastructure automation. Strong hands-on experience with **Azure**, **Kubernetes (AKS)**, **Terraform**, **Jenkins**, **GitHub Actions**, **Helm**, **ArgoCD**, and distributed systems.
+Alongside my platform work, I have built internal tools, dashboards and deployment portals for engineering teams, so I know both sides: a UI people find clear and fast, and the **Azure**, **Kubernetes**, **GitHub Actions** and **Terraform** setup that keeps it running. I care about accessibility (WCAG 2.1 AA), clean reusable components, and automated tests.
+
+👉 See **[LearnHub](https://github.com/anilkumardvr/learnhub)**: an accessible Angular + ASP.NET Core learning app with tests and CI.
 
 📍 **Toronto, ON, Canada**&nbsp;&nbsp;|&nbsp;&nbsp;📧 [anilkumardevandla21@gmail.com](mailto:anilkumardevandla21@gmail.com)&nbsp;&nbsp;|&nbsp;&nbsp;🌐 [Portfolio](https://anilkumardvr.github.io/portfolio/)
 
@@ -40,11 +42,12 @@ Proven expertise in developer platforms, GitOps workflows, reusable deployment p
 
 | | |
 |---|---|
-| 🏢 **Role** | Senior DevOps Engineer @ **Kyndryl** |
+| 🏢 **Role** | Senior DevOps Engineer @ **LTIMindtree** |
+| 💻 **Build** | Angular · TypeScript · C# .NET Core |
 | ☁️ **Cloud** | Azure · AWS · GCP |
 | 🏆 **Cert** | Google Cloud Pro DevOps |
 | 📍 **Location** | Toronto, ON, Canada |
-| 🎯 **Focus** | Platform Engineering · IaC |
+| 🎯 **Focus** | Front end · APIs · CI/CD |
 
 </td>
 </tr>
@@ -56,9 +59,39 @@ Proven expertise in developer platforms, GitOps workflows, reusable deployment p
 
 ## ◼ TECH STACK
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&duration=1800&pause=400&color=E50914&center=true&vCenter=true&width=600&lines=☁️+Cloud+Platforms;⚙️+Container+%26+Orchestration;🏗️+Infrastructure+as+Code;🔄+DevOps+%26+CI%2FCD;📊+Observability+%26+Monitoring)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&duration=1800&pause=400&color=E50914&center=true&vCenter=true&width=600&lines=🎨+Front+End;🧩+Back+End+%26+APIs;☁️+Cloud+Platforms;🔄+DevOps+%26+CI%2FCD;📊+Observability+%26+Monitoring)](https://git.io/typing-svg)
 
 </div>
+
+**🎨 Front End**
+
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Vue.js](https://img.shields.io/badge/Vue.js-35495E?style=for-the-badge&logo=vue.js&logoColor=4FC08D)
+![RxJS](https://img.shields.io/badge/RxJS-B7178C?style=for-the-badge&logo=reactivex&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Sass](https://img.shields.io/badge/Sass-CC6699?style=for-the-badge&logo=sass&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![WCAG](https://img.shields.io/badge/WCAG_2.1_AA-005A9C?style=for-the-badge&logo=w3c&logoColor=white)
+
+**🧩 Back End & APIs**
+
+![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![.NET Core](https://img.shields.io/badge/.NET_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![ASP.NET MVC](https://img.shields.io/badge/ASP.NET_MVC-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![Entity Framework](https://img.shields.io/badge/Entity_Framework-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoft-sql-server&logoColor=white)
+![REST APIs](https://img.shields.io/badge/REST_APIs-009688?style=for-the-badge&logo=swagger&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
+
+**🧪 Testing & Workflow**
+
+![Jasmine](https://img.shields.io/badge/Jasmine-8A4182?style=for-the-badge&logo=jasmine&logoColor=white)
+![xUnit](https://img.shields.io/badge/xUnit-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Jira](https://img.shields.io/badge/Agile_%2F_Scrum-0052CC?style=for-the-badge&logo=jira&logoColor=white)
 
 **☁️ Cloud Platforms**
 
@@ -113,19 +146,34 @@ Proven expertise in developer platforms, GitOps workflows, reusable deployment p
 
 <div align="center">
 
+## ◼ FEATURED PROJECTS
+
+</div>
+
+| Project | What it shows | Stack |
+|---|---|---|
+| **[LearnHub](https://github.com/anilkumardvr/learnhub)** | Accessible mini e-learning app: course search and filters, lesson progress tracking, WCAG 2.1 AA patterns (live regions, focus management, skip link), unit and integration tests, CI on every PR | Angular 17 · TypeScript · RxJS · SCSS · ASP.NET Core 8 · EF Core · SQL Server · xUnit · GitHub Actions |
+| **[Portfolio](https://github.com/anilkumardvr/portfolio)** ([live](https://anilkumardvr.github.io/portfolio/)) | Streaming-style personal portfolio with profile picker, animated intro, reusable card rows and a timeline, deployed to GitHub Pages by a pipeline | React 18 · TypeScript · React Router · CSS · GitHub Actions |
+| **[Sruthi Arts](https://github.com/anilkumardvr/SruthiArts)** | Online art shop: started as an ASP.NET Core site, modernized into a fast static storefront with PayPal checkout and a CMS admin page for uploading paintings | ASP.NET Core · JavaScript · HTML5 · CSS3 · GitHub Pages |
+
+<img width="100%" height="4" src="https://capsule-render.vercel.app/api?type=rect&color=0:0d0d0d,50:8B0000,100:E50914&height=4&animation=twinkling"/>
+
+<div align="center">
+
 ## ◼ EXPERIENCE
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&duration=2500&pause=600&color=E50914&center=true&vCenter=true&width=800&lines=🔷+Kyndryl+%7C+Senior+DevOps+Engineer+%7C+Apr+2026–Present;🔷+First+National+Financial+%7C+Azure+Infra+Engineer+%7C+2023–2026;🔷+ADP+%7C+DevOps+%2F+Azure+Engineer+%7C+2019–2023;🔷+Gemini+Consulting+%7C+Software+Engineer+%7C+2017–2019)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&duration=2500&pause=600&color=E50914&center=true&vCenter=true&width=800&lines=🔷+LTIMindtree+%7C+Senior+DevOps+Engineer+%7C+Apr+2026–Present;🔷+First+National+Financial+%7C+Azure+Infra+Engineer+%7C+2023–2026;🔷+ADP+%7C+DevOps+%2F+Azure+Engineer+%7C+2019–2023;🔷+Gemini+Consulting+%7C+Software+Engineer+%7C+2017–2019)](https://git.io/typing-svg)
 
 </div>
 
 <details>
-<summary><b>🔷 Kyndryl — Senior DevOps Engineer | AI Infra & Platform Engineering</b> &nbsp;<code>Apr 2026 – Present</code></summary>
+<summary><b>🔷 LTIMindtree — Senior DevOps Engineer | AI Infra & Platform Engineering</b> &nbsp;<code>Apr 2026 – Present</code></summary>
 
 <br/>
 
-> AKS · Kubernetes · GitHub Actions · Terraform · ArgoCD · Helm · RabbitMQ · Couchbase · MinIO · Azure Key Vault
+> Angular · TypeScript · C# .NET Core · AKS · Kubernetes · GitHub Actions · Terraform · ArgoCD · Helm · RabbitMQ · Azure Key Vault
 
+- Build internal web tools for engineering teams alongside platform work: Angular/TypeScript front ends backed by C# .NET Core REST APIs, delivered through the same CI/CD pipelines
 - Designed and operated Kubernetes-based platform infrastructure supporting enterprise middleware and distributed applications
 - Built reusable CI/CD workflows and deployment automation using GitHub Actions, Azure DevOps, Jenkins, and IaC practices
 - Implemented GitOps deployment patterns using ArgoCD and standardized Helm-based deployment templates
@@ -140,8 +188,9 @@ Proven expertise in developer platforms, GitOps workflows, reusable deployment p
 
 <br/>
 
-> Azure · AKS · Kubernetes · Terraform · GitOps · Azure Monitor · Prometheus · Grafana · Elasticsearch · Velero
+> Angular · TypeScript · C# .NET Core · Azure · AKS · Kubernetes · Terraform · GitOps · Azure Monitor · Prometheus · Grafana · Velero
 
+- Built dashboards and deployment portals in Angular and TypeScript with C# .NET Core APIs, giving development teams self-service views of environments, releases and pipeline status
 - Designed and maintained Kubernetes-based cloud platforms supporting application modernization and developer enablement
 - Built reusable CI/CD pipelines and standardized deployment patterns to accelerate software delivery across multiple environments
 - Managed Kubernetes resources: namespaces, ingress, secrets, ConfigMaps, and workload identity integrations
@@ -156,8 +205,9 @@ Proven expertise in developer platforms, GitOps workflows, reusable deployment p
 
 <br/>
 
-> Linux · RHEL · Ubuntu · Windows Server · IIS · Cloud Storage · Backup Automation
+> C# · ASP.NET MVC · .NET Core · Angular · Windows Server · IIS · Linux · Cloud Storage · Backup Automation
 
+- Developed and maintained internal ASP.NET MVC / .NET Core tools and Angular screens alongside infrastructure duties, and hosted them on IIS
 - Administered Linux servers: user management, package management, system hardening, and troubleshooting
 - Managed Windows Server environments including IIS hosting, services, and application deployments
 - Provided hands-on support for cloud storage, backup automation, and efficient object storage usage
@@ -170,8 +220,9 @@ Proven expertise in developer platforms, GitOps workflows, reusable deployment p
 
 <br/>
 
-> Linux · Unix · Nagios · AWS EC2 · Auto Scaling · Load Balancers · Firewalls
+> JavaScript · HTML5 · CSS3 · C# · Linux · Unix · Nagios · AWS EC2 · Auto Scaling · Load Balancers
 
+- Built web pages and small C# utilities for internal monitoring and reporting alongside server administration
 - Administered Linux/Unix servers: installation, configuration, and monitoring
 - Configured Nagios monitoring and alerting for infrastructure performance management
 - Implemented AWS infrastructure: EC2, Auto Scaling, and Load Balancers
