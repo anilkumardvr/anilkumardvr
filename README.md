@@ -162,41 +162,26 @@ Alongside my platform work, I have built internal tools, dashboards and deployme
 
 ## ◼ EXPERIENCE
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&duration=2500&pause=600&color=E50914&center=true&vCenter=true&width=800&lines=🔷+LTIMindtree+%7C+Senior+DevOps+Engineer+%7C+Apr+2026–Present;🔷+First+National+Financial+%7C+Azure+Infra+Engineer+%7C+2023–2026;🔷+ADP+%7C+DevOps+%2F+Azure+Engineer+%7C+2019–2023;🔷+Gemini+Consulting+%7C+Software+Engineer+%7C+2017–2019)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&duration=2500&pause=600&color=E50914&center=true&vCenter=true&width=800&lines=🔷+LTIMindtree+%7C+Senior+DevOps+Engineer+%7C+Feb+2023–Present;🔷+ADP+%7C+DevOps+%2F+Azure+Engineer+%7C+2019–2023;🔷+Gemini+Consulting+%7C+Software+Engineer+%7C+2017–2019)](https://git.io/typing-svg)
 
 </div>
 
 <details>
-<summary><b>🔷 LTIMindtree — Senior DevOps Engineer | AI Infra & Platform Engineering</b> &nbsp;<code>Apr 2026 – Present</code></summary>
+<summary><b>🔷 LTIMindtree — Senior DevOps Engineer | AI Infra & Platform Engineering</b> &nbsp;<code>Feb 2023 – Present</code></summary>
 
 <br/>
 
 > Angular · TypeScript · C# .NET Core · AKS · Kubernetes · GitHub Actions · Terraform · ArgoCD · Helm · RabbitMQ · Azure Key Vault
 
 - Build internal web tools for engineering teams alongside platform work: Angular/TypeScript front ends backed by C# .NET Core REST APIs, delivered through the same CI/CD pipelines
+- Built dashboards and deployment portals in Angular and TypeScript with C# .NET Core APIs, giving development teams self-service views of environments, releases and pipeline status
 - Designed and operated Kubernetes-based platform infrastructure supporting enterprise middleware and distributed applications
 - Built reusable CI/CD workflows and deployment automation using GitHub Actions, Azure DevOps, Jenkins, and IaC practices
 - Implemented GitOps deployment patterns using ArgoCD and standardized Helm-based deployment templates
 - Managed highly available middleware: **RabbitMQ, ActiveMQ Artemis, Couchbase, MinIO, Memcached** on K8s
 - Automated infrastructure provisioning, secrets management, and workload identity integrations using Terraform and Azure Key Vault
 - Improved platform reliability through incident response, RCA, monitoring, and proactive infrastructure optimization
-
-</details>
-
-<details>
-<summary><b>🔷 First National Financial — Azure Cloud Infrastructure Engineer</b> &nbsp;<code>Feb 2023 – Apr 2026</code></summary>
-
-<br/>
-
-> Angular · TypeScript · C# .NET Core · Azure · AKS · Kubernetes · Terraform · GitOps · Azure Monitor · Prometheus · Grafana · Velero
-
-- Built dashboards and deployment portals in Angular and TypeScript with C# .NET Core APIs, giving development teams self-service views of environments, releases and pipeline status
-- Designed and maintained Kubernetes-based cloud platforms supporting application modernization and developer enablement
-- Built reusable CI/CD pipelines and standardized deployment patterns to accelerate software delivery across multiple environments
-- Managed Kubernetes resources: namespaces, ingress, secrets, ConfigMaps, and workload identity integrations
-- Implemented GitOps deployment patterns and automated infrastructure provisioning using Terraform
-- Implemented observability using Azure Monitor, Prometheus, Grafana, Elasticsearch, and Log Analytics
-- Backup and disaster recovery strategies using **Velero**
+- Implemented observability with Azure Monitor, Prometheus, Grafana, Elasticsearch and Log Analytics, and backup and disaster recovery with **Velero**
 
 </details>
 
