@@ -6,7 +6,6 @@
 
 <div align="center">
 
-[![Profile Views](https://komarev.com/ghpvc/?username=anilkumardvr&label=Profile+Views&color=E50914&style=flat-square)](https://github.com/anilkumardvr)&nbsp;
 [![GitHub followers](https://img.shields.io/github/followers/anilkumardvr?label=Followers&style=flat-square&color=E50914)](https://github.com/anilkumardvr)&nbsp;
 [![Portfolio](https://img.shields.io/badge/🌐_Portfolio-Live-E50914?style=flat-square)](https://anilkumardvr.github.io/portfolio/)&nbsp;
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/anilkumardevandla)
