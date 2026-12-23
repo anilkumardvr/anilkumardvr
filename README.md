@@ -1,44 +1,54 @@
-<img src="./assets/banner.svg" width="100%" alt="Anil Kumar Devandla, Senior Cloud and DevOps Engineer"/>
+<img src="./assets/banner.svg" width="100%" alt="Anil Kumar Devandla, Senior Cloud and DevOps Engineer in Toronto. Animation: workloads moving from an on-premises rack into an Azure Kubernetes Service cluster."/>
 
 <p align="center">
-  <a href="https://anilkumardvr.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-E50914?style=for-the-badge&logo=react&logoColor=white" alt="Portfolio"/></a>
-  <a href="https://www.linkedin.com/in/anilkumardevandla/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"/></a>
-  <a href="mailto:anilkumardevandla21@gmail.com"><img src="https://img.shields.io/badge/Email-24292F?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://anilkumardvr.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-1F7FE0?style=for-the-badge" alt="Portfolio"/></a>
+  <a href="https://www.linkedin.com/in/anilkumardevandla/"><img src="https://img.shields.io/badge/LinkedIn-0B2340?style=for-the-badge" alt="LinkedIn"/></a>
+  <a href="mailto:anilkumardevandla21@gmail.com"><img src="https://img.shields.io/badge/Email-0B2340?style=for-the-badge" alt="Email"/></a>
 </p>
 
-I move enterprise workloads onto **Azure Kubernetes Service**, automate the infrastructure under them with **Terraform**, and build the **CI/CD pipelines** that ship them safely. That adds up to 6+ years across Azure and AWS, much of it in financial services.
+I move enterprise workloads onto **Azure Kubernetes Service**, automate the infrastructure under them with **Terraform**, and build the **CI/CD pipelines** that ship them safely. That adds up to 6+ years across Azure and AWS, much of it in financial services. I also build the internal dashboards and portals teams use on top, in **Angular**, **TypeScript** and **C# / .NET**.
 
-I also build the tools teams use on top: internal dashboards and portals in **Angular**, **TypeScript** and **C# / .NET**.
+> **Available now** for senior DevOps, cloud, platform and SRE roles in the GTA or remote in Canada.
 
-- 📍 Toronto, Canada
-- 💼 Open to senior DevOps, Cloud, Platform and SRE roles in the GTA or remote in Canada
-- 🏅 Google Cloud Certified Professional Cloud DevOps Engineer
+## How I ship
 
-## Tech stack
-
-<p>
-  <img src="https://skillicons.dev/icons?i=azure,aws,gcp,kubernetes,docker,terraform,ansible,githubactions,jenkins,prometheus,grafana,linux&perline=12" alt="Azure, AWS, Google Cloud, Kubernetes, Docker, Terraform, Ansible, GitHub Actions, Jenkins, Prometheus, Grafana, Linux"/>
-  <br/>
-  <img src="https://skillicons.dev/icons?i=python,bash,powershell,angular,ts,react,vue,cs,dotnet,rabbitmq,elasticsearch,mongodb&perline=12" alt="Python, Bash, PowerShell, Angular, TypeScript, React, Vue, C#, .NET, RabbitMQ, Elasticsearch, MongoDB"/>
-</p>
-
-| Area | Tools |
-|:---|:---|
-| **Cloud and Kubernetes** | Azure, AWS, GCP, AKS, ACR, Docker, Helm, Gateway API |
-| **Infrastructure as code** | Terraform, Ansible, ARM templates |
-| **CI/CD and GitOps** | GitHub Actions, Azure DevOps, Jenkins, ArgoCD |
-| **Security** | Key Vault, Entra ID, Workload Identity, RBAC, Veracode |
-| **Observability** | Prometheus, Grafana, Azure Monitor, Splunk, Dynatrace, ELK |
-| **Middleware and data** | RabbitMQ, ActiveMQ Artemis, Couchbase, MinIO, MongoDB, Azure SQL |
-| **Application development** | Angular, TypeScript, React, Vue, C#, ASP.NET Core, REST APIs |
+```mermaid
+flowchart LR
+  A[Commit] --> B[Build and test<br/>GitHub Actions, Jenkins]
+  B --> C[Security scan<br/>Veracode]
+  C --> D[Package<br/>Helm, ACR]
+  D --> E[Deploy<br/>ArgoCD to AKS]
+  E --> F[Observe<br/>Prometheus, Grafana]
+  F -. feedback .-> A
+```
 
 ## Featured projects
 
-| Project | What it does | Built with |
-|:---|:---|:---|
-| **[LearnHub](https://github.com/anilkumardvr/learnhub)**<br/>[![CI](https://github.com/anilkumardvr/learnhub/actions/workflows/ci.yml/badge.svg)](https://github.com/anilkumardvr/learnhub/actions/workflows/ci.yml) | Accessible e-learning app with course search, progress tracking and automated tests on every pull request | Angular, ASP.NET Core, EF Core, xUnit, GitHub Actions |
-| **[Portfolio](https://github.com/anilkumardvr/portfolio)**<br/>[View live](https://anilkumardvr.github.io/portfolio/) | Streaming-style portfolio with an animated intro, deployed automatically | React, TypeScript, GitHub Actions, GitHub Pages |
-| **[Sruthi Arts](https://github.com/anilkumardvr/SruthiArts)** | Online art shop with PayPal checkout and an admin page for adding paintings, rebuilt from ASP.NET Core as a static site | JavaScript, HTML, CSS, GitHub Pages |
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://anilkumardvr.github.io/learnhub/"><img src="./assets/learnhub.jpg" width="100%" alt="Screenshot of LearnHub"/></a>
+      <h3>LearnHub</h3>
+      <p>Accessible e-learning app with course search and progress tracking. Tests run on every pull request.</p>
+      <p><sub>Angular, ASP.NET Core, EF Core, xUnit</sub></p>
+      <p><a href="https://anilkumardvr.github.io/learnhub/"><b>Live demo</b></a> &nbsp; <a href="https://github.com/anilkumardvr/learnhub">Code</a></p>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://anilkumardvr.github.io/portfolio/"><img src="./assets/portfolio.jpg" width="100%" alt="Screenshot of Portfolio"/></a>
+      <h3>Portfolio</h3>
+      <p>Streaming-style portfolio with an animated intro, deployed automatically.</p>
+      <p><sub>React, TypeScript, GitHub Actions</sub></p>
+      <p><a href="https://anilkumardvr.github.io/portfolio/"><b>View site</b></a> &nbsp; <a href="https://github.com/anilkumardvr/portfolio">Code</a></p>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://anilkumardvr.github.io/SruthiArts/"><img src="./assets/sruthi-arts.jpg" width="100%" alt="Screenshot of Sruthi Arts"/></a>
+      <h3>Sruthi Arts</h3>
+      <p>Online art shop with PayPal checkout and an admin page for adding paintings.</p>
+      <p><sub>JavaScript, HTML, CSS</sub></p>
+      <p><a href="https://anilkumardvr.github.io/SruthiArts/"><b>Visit shop</b></a> &nbsp; <a href="https://github.com/anilkumardvr/SruthiArts">Code</a></p>
+    </td>
+  </tr>
+</table>
 
 ## Experience
 
@@ -86,6 +96,39 @@ I also build the tools teams use on top: internal dashboards and portals in **An
 - Ran WebLogic on RHEL and CentOS, and automated routine administration with Bash and Python
 
 </details>
+
+## Tech stack
+
+<table>
+  <tr>
+    <td width="28%"><b>Cloud and Kubernetes</b></td>
+    <td><img src="https://skillicons.dev/icons?i=azure,aws,gcp,kubernetes,docker" height="36" alt=""/><br/>Azure, AKS, ACR, AWS, GCP, Docker, Helm, Gateway API</td>
+  </tr>
+  <tr>
+    <td width="28%"><b>Infrastructure as code</b></td>
+    <td><img src="https://skillicons.dev/icons?i=terraform,ansible,powershell,bash" height="36" alt=""/><br/>Terraform, Ansible, ARM templates, PowerShell, Bash</td>
+  </tr>
+  <tr>
+    <td width="28%"><b>CI/CD and GitOps</b></td>
+    <td><img src="https://skillicons.dev/icons?i=githubactions,jenkins" height="36" alt=""/><br/>GitHub Actions, Azure DevOps, Jenkins, ArgoCD</td>
+  </tr>
+  <tr>
+    <td width="28%"><b>Observability</b></td>
+    <td><img src="https://skillicons.dev/icons?i=prometheus,grafana,elasticsearch" height="36" alt=""/><br/>Prometheus, Grafana, Azure Monitor, Splunk, Dynatrace, ELK</td>
+  </tr>
+  <tr>
+    <td width="28%"><b>Security</b></td>
+    <td>Key Vault, Entra ID, Workload Identity, RBAC, Veracode</td>
+  </tr>
+  <tr>
+    <td width="28%"><b>Middleware and data</b></td>
+    <td><img src="https://skillicons.dev/icons?i=rabbitmq,mongodb" height="36" alt=""/><br/>RabbitMQ, ActiveMQ Artemis, Couchbase, MinIO, MongoDB, Azure SQL</td>
+  </tr>
+  <tr>
+    <td width="28%"><b>Application development</b></td>
+    <td><img src="https://skillicons.dev/icons?i=angular,ts,react,vue,cs,dotnet,python" height="36" alt=""/><br/>Angular, TypeScript, React, Vue, C#, ASP.NET Core, Python</td>
+  </tr>
+</table>
 
 ## Certifications and education
 
