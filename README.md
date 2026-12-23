@@ -6,7 +6,7 @@
   <a href="mailto:anilkumardevandla21@gmail.com"><img src="https://img.shields.io/badge/Email-0B2340?style=for-the-badge" alt="Email"/></a>
 </p>
 
-I move enterprise workloads onto **Azure Kubernetes Service**, automate the infrastructure under them with **Terraform**, and build the **CI/CD pipelines** that ship them safely. That adds up to 6+ years across Azure and AWS, much of it in financial services. I also build the internal dashboards and portals teams use on top, in **Angular**, **TypeScript** and **C# / .NET**.
+I move enterprise workloads onto **Azure Kubernetes Service**, automate the infrastructure under them with **Terraform**, and build the **CI/CD pipelines** that ship them safely. That adds up to 7 years across Azure and AWS, much of it in financial services. I also build the internal dashboards and portals teams use on top, in **Angular**, **TypeScript** and **C# / .NET**.
 
 > **Available now** for senior DevOps, cloud, platform and SRE roles in the GTA or remote in Canada.
 
