@@ -1,29 +1,58 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" role="img" aria-labelledby="t d">
-<title id="t">Anil Kumar Devandla</title>
-<desc id="d">Senior Cloud and DevOps Engineer, Toronto. A delivery pipeline: commit, build, scan, deploy, observe.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" role="img" aria-labelledby="t d">
+<title id="t">Anil Kumar Devandla, Senior Cloud and DevOps Engineer</title>
+<desc id="d">Workloads move one by one from an on-premises rack into an Azure Kubernetes Service cluster.</desc>
 <style>
-.s{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}
-.m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
-.n{animation:p 6s infinite}
-@keyframes p{0%,12%{fill:#E50914}30%,100%{fill:#2a1416}}
-.r{animation:r 6s linear infinite}
-@keyframes r{0%{transform:translateX(0);opacity:1}72%{transform:translateX(1020px);opacity:1}80%,100%{transform:translateX(1020px);opacity:0}}
-@media (prefers-reduced-motion:reduce){.n,.r{animation:none}}
+text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}
+@keyframes m0{0%,6%{transform:translate(-320px,-75px);fill:#F5B95F}15%,94%{transform:none;fill:#fff;opacity:1}97%{transform:none;fill:#fff;opacity:0}98%{transform:translate(-320px,-75px);fill:#F5B95F;opacity:0}100%{transform:translate(-320px,-75px);fill:#F5B95F;opacity:1}}
+@keyframes h0{0%,14%{fill:#12375F}18%,94%{fill:#1F7FE0}100%{fill:#12375F}}
+.m0{animation:m0 14s cubic-bezier(.6,0,.2,1) infinite}.h0{animation:h0 14s infinite}
+@keyframes m1{0%,12%{transform:translate(-167px,-75px);fill:#F5B95F}21%,94%{transform:none;fill:#fff;opacity:1}97%{transform:none;fill:#fff;opacity:0}98%{transform:translate(-167px,-75px);fill:#F5B95F;opacity:0}100%{transform:translate(-167px,-75px);fill:#F5B95F;opacity:1}}
+@keyframes h1{0%,20%{fill:#12375F}24%,94%{fill:#1F7FE0}100%{fill:#12375F}}
+.m1{animation:m1 14s cubic-bezier(.6,0,.2,1) infinite}.h1{animation:h1 14s infinite}
+@keyframes m2{0%,18%{transform:translate(-266px,68px);fill:#F5B95F}27%,94%{transform:none;fill:#fff;opacity:1}97%{transform:none;fill:#fff;opacity:0}98%{transform:translate(-266px,68px);fill:#F5B95F;opacity:0}100%{transform:translate(-266px,68px);fill:#F5B95F;opacity:1}}
+@keyframes h2{0%,26%{fill:#12375F}30%,94%{fill:#1F7FE0}100%{fill:#12375F}}
+.m2{animation:m2 14s cubic-bezier(.6,0,.2,1) infinite}.h2{animation:h2 14s infinite}
+@keyframes m3{0%,24%{transform:translate(-328px,68px);fill:#F5B95F}33%,94%{transform:none;fill:#fff;opacity:1}97%{transform:none;fill:#fff;opacity:0}98%{transform:translate(-328px,68px);fill:#F5B95F;opacity:0}100%{transform:translate(-328px,68px);fill:#F5B95F;opacity:1}}
+@keyframes h3{0%,32%{fill:#12375F}36%,94%{fill:#1F7FE0}100%{fill:#12375F}}
+.m3{animation:m3 14s cubic-bezier(.6,0,.2,1) infinite}.h3{animation:h3 14s infinite}
+@keyframes m4{0%,30%{transform:translate(-427px,25px);fill:#F5B95F}39%,94%{transform:none;fill:#fff;opacity:1}97%{transform:none;fill:#fff;opacity:0}98%{transform:translate(-427px,25px);fill:#F5B95F;opacity:0}100%{transform:translate(-427px,25px);fill:#F5B95F;opacity:1}}
+@keyframes h4{0%,38%{fill:#12375F}42%,94%{fill:#1F7FE0}100%{fill:#12375F}}
+.m4{animation:m4 14s cubic-bezier(.6,0,.2,1) infinite}.h4{animation:h4 14s infinite}
+@keyframes m5{0%,36%{transform:translate(-328px,-68px);fill:#F5B95F}45%,94%{transform:none;fill:#fff;opacity:1}97%{transform:none;fill:#fff;opacity:0}98%{transform:translate(-328px,-68px);fill:#F5B95F;opacity:0}100%{transform:translate(-328px,-68px);fill:#F5B95F;opacity:1}}
+@keyframes h5{0%,44%{fill:#12375F}48%,94%{fill:#1F7FE0}100%{fill:#12375F}}
+.m5{animation:m5 14s cubic-bezier(.6,0,.2,1) infinite}.h5{animation:h5 14s infinite}
+@keyframes m6{0%,42%{transform:translate(-266px,-18px);fill:#F5B95F}51%,94%{transform:none;fill:#fff;opacity:1}97%{transform:none;fill:#fff;opacity:0}98%{transform:translate(-266px,-18px);fill:#F5B95F;opacity:0}100%{transform:translate(-266px,-18px);fill:#F5B95F;opacity:1}}
+@keyframes h6{0%,50%{fill:#12375F}54%,94%{fill:#1F7FE0}100%{fill:#12375F}}
+.m6{animation:m6 14s cubic-bezier(.6,0,.2,1) infinite}.h6{animation:h6 14s infinite}
+@media (prefers-reduced-motion:reduce){rect,polygon{animation:none!important}}
 </style>
-<rect width="1200" height="340" rx="18" fill="#0d0d0f"/>
-<rect x="60" y="52" width="6" height="118" rx="3" fill="#E50914"/>
-<text class="s" x="88" y="104" font-size="62" font-weight="800" fill="#fff" letter-spacing="-1">Anil Kumar Devandla</text>
-<text class="s" x="90" y="158" font-size="31" fill="#d0d0d6">Senior Cloud &amp; DevOps Engineer</text>
-<path d="M90 238H1110" stroke="#3a3a40" stroke-width="3"/>
-<circle class="n" style="animation-delay:0.00s" cx="90" cy="238" r="15" fill="#2a1416" stroke="#E50914" stroke-width="3"/>
-<text class="m" x="90" y="291" font-size="24" fill="#a9a9b2" text-anchor="middle">commit</text>
-<circle class="n" style="animation-delay:1.08s" cx="345" cy="238" r="15" fill="#2a1416" stroke="#E50914" stroke-width="3"/>
-<text class="m" x="345" y="291" font-size="24" fill="#a9a9b2" text-anchor="middle">build</text>
-<circle class="n" style="animation-delay:2.16s" cx="600" cy="238" r="15" fill="#2a1416" stroke="#E50914" stroke-width="3"/>
-<text class="m" x="600" y="291" font-size="24" fill="#a9a9b2" text-anchor="middle">scan</text>
-<circle class="n" style="animation-delay:3.24s" cx="855" cy="238" r="15" fill="#2a1416" stroke="#E50914" stroke-width="3"/>
-<text class="m" x="855" y="291" font-size="24" fill="#a9a9b2" text-anchor="middle">deploy</text>
-<circle class="n" style="animation-delay:4.32s" cx="1110" cy="238" r="15" fill="#2a1416" stroke="#E50914" stroke-width="3"/>
-<text class="m" x="1110" y="291" font-size="24" fill="#a9a9b2" text-anchor="middle">observe</text>
-<circle class="r" cx="90" cy="238" r="7" fill="#fff"/>
+<rect width="1200" height="420" rx="16" fill="#0B2340"/>
+<text x="56" y="150" font-size="84" font-weight="800" letter-spacing="-2.5" fill="#fff">Anil Kumar</text>
+<text x="56" y="236" font-size="84" font-weight="800" letter-spacing="-2.5" fill="#fff">Devandla</text>
+<text x="60" y="308" font-size="33" fill="#BCD6F2">Senior Cloud &amp; DevOps Engineer</text>
+<text x="60" y="352" font-size="27" fill="#8FB3D9">Toronto, Canada</text>
+<rect x="610" y="87" width="106" height="214" rx="10" fill="#0F2D50" stroke="#47688C" stroke-width="2"/>
+<rect x="625" y="102" width="30" height="30" rx="5" fill="none" stroke="#47688C" stroke-width="2"/>
+<rect x="671" y="102" width="30" height="30" rx="5" fill="none" stroke="#47688C" stroke-width="2"/>
+<rect x="625" y="152" width="30" height="30" rx="5" fill="none" stroke="#47688C" stroke-width="2"/>
+<rect x="671" y="152" width="30" height="30" rx="5" fill="none" stroke="#47688C" stroke-width="2"/>
+<rect x="625" y="202" width="30" height="30" rx="5" fill="none" stroke="#47688C" stroke-width="2"/>
+<rect x="671" y="202" width="30" height="30" rx="5" fill="none" stroke="#47688C" stroke-width="2"/>
+<rect x="625" y="252" width="30" height="30" rx="5" fill="none" stroke="#47688C" stroke-width="2"/>
+<polygon class="h0" points="1009,221 960,249 911,221 911,164 960,135 1009,163" fill="#1F7FE0"/>
+<polygon class="h1" points="902,221 853,249 803,221 803,164 853,135 902,163" fill="#1F7FE0"/>
+<polygon class="h2" points="956,128 906,156 857,128 857,71 906,42 956,71" fill="#1F7FE0"/>
+<polygon class="h3" points="1063,128 1014,156 964,128 964,71 1014,42 1063,70" fill="#1F7FE0"/>
+<polygon class="h4" points="1117,221 1067,249 1018,221 1018,164 1067,135 1117,163" fill="#1F7FE0"/>
+<polygon class="h5" points="1063,314 1014,342 964,314 964,257 1014,228 1063,257" fill="#1F7FE0"/>
+<polygon class="h6" points="956,314 906,342 857,314 857,257 906,228 956,257" fill="#1F7FE0"/>
+<rect class="m0" x="946" y="178" width="28" height="28" rx="5" fill="#fff"/>
+<rect class="m1" x="839" y="178" width="28" height="28" rx="5" fill="#fff"/>
+<rect class="m2" x="892" y="85" width="28" height="28" rx="5" fill="#fff"/>
+<rect class="m3" x="1000" y="85" width="28" height="28" rx="5" fill="#fff"/>
+<rect class="m4" x="1053" y="178" width="28" height="28" rx="5" fill="#fff"/>
+<rect class="m5" x="1000" y="271" width="28" height="28" rx="5" fill="#fff"/>
+<rect class="m6" x="892" y="271" width="28" height="28" rx="5" fill="#fff"/>
+<text x="663" y="382" font-size="25" fill="#F5B95F" text-anchor="middle">On-premises</text>
+<text x="960" y="382" font-size="25" fill="#7CBBFF" text-anchor="middle">Azure Kubernetes Service</text>
 </svg>
