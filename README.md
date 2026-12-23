@@ -14,6 +14,14 @@ I move enterprise workloads onto **Azure Kubernetes Service**, automate the infr
 
 <table>
   <tr>
+    <td colspan="3">
+      <h3>AKS GitOps platform</h3>
+      <p>Terraform for a locked-down AKS cluster, a hardened Helm chart, and Argo CD delivery to dev and prod. Every push is tested, including a real Argo CD deployment to a temporary Kubernetes cluster.</p>
+      <p><sub>Terraform, AKS, Helm, Argo CD, GitHub Actions, Checkov</sub></p>
+      <p><a href="https://github.com/anilkumardvr/aks-gitops-platform"><b>View code</b></a> &nbsp; <a href="https://github.com/anilkumardvr/aks-gitops-platform/actions/workflows/ci.yml"><img src="https://github.com/anilkumardvr/aks-gitops-platform/actions/workflows/ci.yml/badge.svg" alt="CI status"/></a></p>
+    </td>
+  </tr>
+  <tr>
     <td width="33%" valign="top">
       <a href="https://anilkumardvr.github.io/learnhub/"><img src="./assets/learnhub.jpg" width="100%" alt="Screenshot of LearnHub"/></a>
       <h3>LearnHub</h3>
