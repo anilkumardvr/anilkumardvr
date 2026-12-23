@@ -10,18 +10,6 @@ I move enterprise workloads onto **Azure Kubernetes Service**, automate the infr
 
 > **Available now** for senior DevOps, cloud, platform and SRE roles in the GTA or remote in Canada.
 
-## How I ship
-
-```mermaid
-flowchart LR
-  A[Commit] --> B[Build and test<br/>GitHub Actions, Jenkins]
-  B --> C[Security scan<br/>Veracode]
-  C --> D[Package<br/>Helm, ACR]
-  D --> E[Deploy<br/>ArgoCD to AKS]
-  E --> F[Observe<br/>Prometheus, Grafana]
-  F -. feedback .-> A
-```
-
 ## Featured projects
 
 <table>
